@@ -1,0 +1,15 @@
+
+Page Section Builder
+Menu Manager
+Footer Manager
+Brands / Manufacturers
+Vendor / Third-Party Products
+Product Attributes
+Product Documents
+Customer Companies
+RFQ Management
+Cart / Order Management
+SEO Manager
+Form Submissions
+Notifications
+Audit Logs
